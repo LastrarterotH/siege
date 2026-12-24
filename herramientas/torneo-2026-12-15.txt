@@ -1,0 +1,64 @@
+=== Primera escala (versiones 1.0 y 2.0), llegaba hasta Stockfish completo ===
+nivel 4 contra nivel 3, 40 partidas: gana 37, tablas 0, pierde 3 (93 % de los puntos para el 4); 122 medias jugadas por partida
+  nivel 3: regalos de pieza uno cada 24 jugadas; pierde un peón o más en el 20 % de sus jugadas
+  nivel 4: regalos de pieza uno cada 37 jugadas; pierde un peón o más en el 17 % de sus jugadas
+nivel 3 contra nivel 2, 40 partidas: gana 29, tablas 4, pierde 7 (78 % de los puntos para el 3); 152 medias jugadas por partida
+  nivel 2: regalos de pieza uno cada 16 jugadas; pierde un peón o más en el 25 % de sus jugadas
+  nivel 3: regalos de pieza uno cada 19 jugadas; pierde un peón o más en el 22 % de sus jugadas
+nivel 2 contra nivel 1, 40 partidas: gana 29, tablas 2, pierde 9 (75 % de los puntos para el 2); 134 medias jugadas por partida
+  nivel 1: regalos de pieza uno cada 9 jugadas; pierde un peón o más en el 36 % de sus jugadas
+  nivel 2: regalos de pieza uno cada 9 jugadas; pierde un peón o más en el 35 % de sus jugadas
+nivel 5 contra nivel 4, 30 partidas: gana 24, tablas 0, pierde 6 (80 % de los puntos para el 5); 86 medias jugadas por partida
+  nivel 4: regalos de pieza uno cada 20 jugadas; pierde un peón o más en el 23 % de sus jugadas
+  nivel 5: regalos de pieza uno cada 23 jugadas; pierde un peón o más en el 20 % de sus jugadas
+nivel 8 contra nivel 7, 6 partidas: gana 6, tablas 0, pierde 0 (100 % de los puntos para el 8); 66 medias jugadas por partida
+  nivel 7: regalos de pieza uno cada 197 jugadas; pierde un peón o más en el 14 % de sus jugadas
+  nivel 8: regalos de pieza ninguno; pierde un peón o más en el 3 % de sus jugadas
+nivel 6 contra nivel 5, 20 partidas: gana 19, tablas 0, pierde 1 (95 % de los puntos para el 6); 83 medias jugadas por partida
+  nivel 5: regalos de pieza uno cada 27 jugadas; pierde un peón o más en el 19 % de sus jugadas
+  nivel 6: regalos de pieza uno cada 70 jugadas; pierde un peón o más en el 10 % de sus jugadas
+nivel 7 contra nivel 6, 14 partidas: gana 13, tablas 0, pierde 1 (93 % de los puntos para el 7); 108 medias jugadas por partida
+  nivel 6: regalos de pieza uno cada 42 jugadas; pierde un peón o más en el 14 % de sus jugadas
+  nivel 7: regalos de pieza uno cada 85 jugadas; pierde un peón o más en el 9 % de sus jugadas
+
+=== Escala para principiantes (la que usa la app desde la versión 2.1) ===
+Niveles: 1 s:1:14:600, 2 s:1:12:300, 3 s:1:12:160, 4 s:2:10:170, 5 s:2:10:110, 6 e:1320:150, 7 e:1450:150, 8 e:1580:200
+
+nivel s:1:12:160 contra nivel s:1:12:300, 40 partidas: gana 30, tablas 4, pierde 6 (80 % de los puntos para el s:1:12:160); 147 medias jugadas por partida
+  nivel s:1:12:300: regalos de pieza uno cada 14 jugadas; pierde un peón o más en el 26 % de sus jugadas
+  nivel s:1:12:160: regalos de pieza uno cada 16 jugadas; pierde un peón o más en el 24 % de sus jugadas
+nivel s:1:12:300 contra nivel s:1:14:600, 40 partidas: gana 32, tablas 6, pierde 2 (88 % de los puntos para el s:1:12:300); 164 medias jugadas por partida
+  nivel s:1:14:600: regalos de pieza uno cada 9 jugadas; pierde un peón o más en el 30 % de sus jugadas
+  nivel s:1:12:300: regalos de pieza uno cada 10 jugadas; pierde un peón o más en el 28 % de sus jugadas
+nivel s:2:10:170 contra nivel s:1:12:160, 40 partidas: gana 34, tablas 2, pierde 4 (88 % de los puntos para el s:2:10:170); 127 medias jugadas por partida
+  nivel s:1:12:160: regalos de pieza uno cada 14 jugadas; pierde un peón o más en el 27 % de sus jugadas
+  nivel s:2:10:170: regalos de pieza uno cada 19 jugadas; pierde un peón o más en el 22 % de sus jugadas
+nivel s:2:10:110 contra nivel s:2:10:170, 40 partidas: gana 32, tablas 2, pierde 6 (83 % de los puntos para el s:2:10:110); 141 medias jugadas por partida
+  nivel s:2:10:170: regalos de pieza uno cada 20 jugadas; pierde un peón o más en el 23 % de sus jugadas
+  nivel s:2:10:110: regalos de pieza uno cada 24 jugadas; pierde un peón o más en el 21 % de sus jugadas
+nivel e:1320:150 contra nivel s:2:10:110, 30 partidas: gana 17, tablas 1, pierde 12 (58 % de los puntos para el e:1320:150); 107 medias jugadas por partida
+  nivel s:2:10:110: regalos de pieza uno cada 28 jugadas; pierde un peón o más en el 21 % de sus jugadas
+  nivel e:1320:150: regalos de pieza uno cada 31 jugadas; pierde un peón o más en el 19 % de sus jugadas
+nivel e:1450:150 contra nivel e:1320:150, 30 partidas: gana 21, tablas 0, pierde 9 (70 % de los puntos para el e:1450:150); 102 medias jugadas por partida
+  nivel e:1320:150: regalos de pieza uno cada 21 jugadas; pierde un peón o más en el 19 % de sus jugadas
+  nivel e:1450:150: regalos de pieza uno cada 25 jugadas; pierde un peón o más en el 17 % de sus jugadas
+nivel e:1580:200 contra nivel e:1450:150, 30 partidas: gana 18, tablas 1, pierde 11 (62 % de los puntos para el e:1580:200); 95 medias jugadas por partida
+  nivel e:1450:150: regalos de pieza uno cada 36 jugadas; pierde un peón o más en el 18 % de sus jugadas
+  nivel e:1580:200: regalos de pieza uno cada 40 jugadas; pierde un peón o más en el 15 % de sus jugadas
+
+Recetas probadas y descartadas en el camino:
+nivel s:3:8:100 contra nivel s:2:10:140, 30 partidas: gana 25, tablas 1, pierde 4 (85 % de los puntos para el s:3:8:100); 127 medias jugadas por partida
+  nivel s:2:10:140: regalos de pieza uno cada 24 jugadas; pierde un peón o más en el 22 % de sus jugadas
+  nivel s:3:8:100: regalos de pieza uno cada 37 jugadas; pierde un peón o más en el 17 % de sus jugadas
+nivel s:2:10:140 contra nivel s:2:10:220, 40 partidas: gana 31, tablas 0, pierde 9 (78 % de los puntos para el s:2:10:140); 138 medias jugadas por partida
+  nivel s:2:10:220: regalos de pieza uno cada 18 jugadas; pierde un peón o más en el 24 % de sus jugadas
+  nivel s:2:10:140: regalos de pieza uno cada 21 jugadas; pierde un peón o más en el 21 % de sus jugadas
+nivel s:2:10:220 contra nivel s:1:12:160, 40 partidas: gana 22, tablas 2, pierde 16 (58 % de los puntos para el s:2:10:220); 148 medias jugadas por partida
+  nivel s:1:12:160: regalos de pieza uno cada 13 jugadas; pierde un peón o más en el 30 % de sus jugadas
+  nivel s:2:10:220: regalos de pieza uno cada 12 jugadas; pierde un peón o más en el 28 % de sus jugadas
+nivel e:1320:150 contra nivel s:3:8:100, 30 partidas: gana 12, tablas 1, pierde 17 (42 % de los puntos para el e:1320:150); 110 medias jugadas por partida
+  nivel s:3:8:100: regalos de pieza uno cada 25 jugadas; pierde un peón o más en el 20 % de sus jugadas
+  nivel e:1320:150: regalos de pieza uno cada 22 jugadas; pierde un peón o más en el 21 % de sus jugadas
+nivel e:1500:200 contra nivel e:1320:150, 24 partidas: gana 20, tablas 0, pierde 4 (83 % de los puntos para el e:1500:200); 83 medias jugadas por partida
+  nivel e:1320:150: regalos de pieza uno cada 22 jugadas; pierde un peón o más en el 21 % de sus jugadas
+  nivel e:1500:200: regalos de pieza uno cada 31 jugadas; pierde un peón o más en el 17 % de sus jugadas

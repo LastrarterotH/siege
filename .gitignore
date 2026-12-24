@@ -1,0 +1,4 @@
+.build/
+.DS_Store
+# El motor pesa 100 MB y no es de este proyecto: se trae con herramientas/motor.sh
+Recursos/Motor/stockfish
